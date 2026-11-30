@@ -21,7 +21,7 @@ yearLastUpdate: 2026
 status: complete
 Version: "000.001"
 VersionComment: "National coverage based on AR5. Our scaling; the original had none"
-url: https://github.com/Chimal93/wetland_condition_indicators/tree/main/VAAT-CONN-01
+url: https://github.com/miljodirektoratet/ec-indikator-vatmark-2026/tree/main/VAAT-CONN-01
 Normalised: Yes
 SpatialAggregationPathway: "Transform (log) - Scale - Truncate - Aggregate (area-weighted arithmetic mean)"
 Precision: "Standard deviation and 95% interval from 1000 bootstrap samples"

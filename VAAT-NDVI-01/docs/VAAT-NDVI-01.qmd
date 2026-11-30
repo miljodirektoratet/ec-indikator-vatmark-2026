@@ -21,7 +21,7 @@ yearLastUpdate: 2026
 status: incomplete
 Version: "000.001"
 VersionComment: "Provisional: MODIS only, no uncertainty"
-url: https://github.com/Chimal93/wetland_condition_indicators/tree/main/VAAT-NDVI-01
+url: https://github.com/miljodirektoratet/ec-indikator-vatmark-2026/tree/main/VAAT-NDVI-01
 Normalised: Yes
 SpatialAggregationPathway: "Scale/Truncate (piecewise linear) - Aggregate (area-weighted arithmetic mean)"
 Precision: "Not estimated"

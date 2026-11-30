@@ -163,7 +163,7 @@ AR50 automatisk uten AR5 og skriver kilden i kolonnen `source`.
 **Mellomlager.** Avledede data som tar over 20 timer å beregne (ca. 2 GB),
 er publisert som Release-filer på GitHub (tag `vaat-conn-01-caches-v1`, fra før indikatoren fikk ny ID) og hentes
 med `R/download_caches.R`. Repoet de hentes fra, settes med miljøvariabelen
-`VAAT_CONN_01_REPO` (standard `Chimal93/wetland_condition_indicators`). Med
+`VAAT_CONN_01_REPO` (standard `miljodirektoratet/ec-indikator-vatmark-2026`). Med
 mellomlageret på plass skriver nesten alle steg «SKIPPING (reading
 published cache, not recomputing)», altså beregnes de ikke på nytt. For å
 beregne et steg på nytt sletter man filene steget lager; overskriften i

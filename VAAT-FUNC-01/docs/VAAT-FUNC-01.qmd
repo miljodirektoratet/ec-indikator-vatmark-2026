@@ -41,7 +41,7 @@ yearLastUpdate: 2026
 status: complete
 Version: "000.003"
 VersionComment: Four separate indicators. IDs are provisional.
-url: https://github.com/Chimal93/wetland_condition_indicators/tree/main/VAAT-FUNC-01
+url: https://github.com/miljodirektoratet/ec-indikator-vatmark-2026/tree/main/VAAT-FUNC-01
 Normalised: Yes
 SpatialAggregationPathway: "Scale/Truncate - Aggregate (ordered beta regression)"
 Precision: "95% intervals and standard deviation from 1000 draws of the model coefficients"

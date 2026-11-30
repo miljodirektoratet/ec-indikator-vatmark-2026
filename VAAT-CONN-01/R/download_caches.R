@@ -21,7 +21,7 @@
 # ---- where the caches live ----------------------------------
 # Override either via environment variable if you fork the repository or
 # publish a newer cache release.
-REPO        <- Sys.getenv("VAAT_CONN_01_REPO", "Chimal93/wetland_condition_indicators")
+REPO        <- Sys.getenv("VAAT_CONN_01_REPO", "miljodirektoratet/ec-indikator-vatmark-2026")
 RELEASE_TAG <- Sys.getenv("VAAT_CONN_01_RELEASE_TAG", "vaat-conn-01-caches-v1")
 
 if (!nzchar(REPO)) {

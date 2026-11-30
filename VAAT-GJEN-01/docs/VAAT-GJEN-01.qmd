@@ -21,7 +21,7 @@ yearLastUpdate: 2026
 status: complete
 Version: "000.002"
 VersionComment: "Reference at 30 m and sampling at 20 m, as in the original workflow"
-url: https://github.com/Chimal93/wetland_condition_indicators/tree/main/VAAT-GJEN-01
+url: https://github.com/miljodirektoratet/ec-indikator-vatmark-2026/tree/main/VAAT-GJEN-01
 Normalised: Yes
 SpatialAggregationPathway: "Truncate/Scale/Transform (sigmoid) - Aggregate (area-weighted arithmetic mean)"
 Precision: "Bootstrap standard error (1000 draws) of the area-weighted mean"

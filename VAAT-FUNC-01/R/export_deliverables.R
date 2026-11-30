@@ -137,7 +137,7 @@ base_metadata <- c(
   "Justification of references" = "Reference = community composition expected under the NiN definition of the main type in near-natural condition, expressed through species' trait values; a normative choice inherited from the original indicator",
   "Data sources"                = "ANO (Arealrepresentativ naturovervåking), Miljødirektoratet (open); Tyler et al. 2021 plant trait database (Ecological Indicators, doi 10.1016/j.ecolind.2020.106923); NiN generalised species lists (Artsdatabanken, open)",
   "Method note"                 = "Open-data reconstruction of the original NINA indicator NO_FUNC_003 (part of NO_FUNC_001-004 on ecRxiv). Same definitions and scaling; reference lists rebuilt from open sources at NiN main-type level",
-  "Documentation"               = "https://github.com/Chimal93/wetland_condition_indicators/tree/main/VAAT-FUNC-01 ; original: https://github.com/NINAnor/ecRxiv/tree/main/indicators/NO_FUNC_001-004 ; https://ninanor.github.io/ecosystemCondition/functional-plant-indicators-wetland.html",
+  "Documentation"               = "https://github.com/miljodirektoratet/ec-indikator-vatmark-2026/tree/main/VAAT-FUNC-01 ; original: https://github.com/NINAnor/ecRxiv/tree/main/indicators/NO_FUNC_001-004 ; https://ninanor.github.io/ecosystemCondition/functional-plant-indicators-wetland.html",
   "Column spelling note"        = "reference_high / reference_low as in the platform's example file; the platform docs and the contract text spell them referance_*",
   "Produced by"                 = "Sállir Natur AS",
   "Generated"                   = format(Sys.time(), "%Y-%m-%d %H:%M")

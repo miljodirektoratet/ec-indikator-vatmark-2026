@@ -141,7 +141,7 @@ metadata <- c(
   "Justification of references"  = "Reference condition = vegetation height of wetland mapped in good ecological condition (NiN tilstand 'god'), i.e. an empirical reference from the least-impacted mapped sites; X0 = forest, the end state of encroachment. Both follow the original indicator's normative choice",
   "Data sources"                 = "Kartverket DTM1/DOM1 (open); NiN nature-type dataset, Miljødirektoratet (open); AR5 (NIBIO, access-restricted; AR50 open fallback); Moen bioclimatic zones (open); OpenStreetMap buildings; Senf et al. disturbance map; SSB grid via Kartverket",
   "Method note"                  = "Open-data reconstruction of the original NINA indicator NO_GJEN_001 (ecosystemCondition / ecRxiv). Same definitions and scaling; inputs replaced by open sources; wetland reference evaluated at 30 m as in the original GEE workflow",
-  "Documentation"                = "https://github.com/Chimal93/wetland_condition_indicators/tree/main/VAAT-GJEN-01 ; original: https://github.com/NINAnor/ecRxiv/tree/main/indicators/NO_GJEN_001 ; https://ninanor.github.io/ecosystemCondition/gjengroing.html",
+  "Documentation"                = "https://github.com/miljodirektoratet/ec-indikator-vatmark-2026/tree/main/VAAT-GJEN-01 ; original: https://github.com/NINAnor/ecRxiv/tree/main/indicators/NO_GJEN_001 ; https://ninanor.github.io/ecosystemCondition/gjengroing.html",
   "Column spelling note"         = "reference_high / reference_low as in the platform's example file; the platform docs and the contract text spell them referance_*",
   "Produced by"                  = "Sállir Natur AS",
   "Generated"                    = format(Sys.time(), "%Y-%m-%d %H:%M")

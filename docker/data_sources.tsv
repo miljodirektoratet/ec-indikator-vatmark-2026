@@ -18,9 +18,9 @@
 indicator	path	how	source
 VAAT-FUNC-01	data/OpenS_data/ano_data/naturovervaking_eksport.gpkg	R/fetch_ano_data.R	https://nedlasting.miljodirektoratet.no/naturovervaking/naturovervaking_eksport.gpkg.zip (ANO field survey, Miljødirektoratet)
 VAAT-FUNC-01	data/OpenS_data/Tyler_data_raw.xlsx	manual	Tyler et al. (2021), Ecological Indicators, supplementary material: https://doi.org/10.1016/j.ecolind.2020.106923
-VAAT-CONN-01	data/LUI_output	R/download_caches.R	GitHub release Chimal93/wetland_condition_indicators, tag vaat-conn-01-caches-v1 (pre-computed caches)
-VAAT-CONN-01	data/wetland_map_simplified	R/download_caches.R	GitHub release Chimal93/wetland_condition_indicators, tag vaat-conn-01-caches-v1 (pre-computed caches)
-VAAT-CONN-01	data/connectivity_output_simplified	R/download_caches.R	GitHub release Chimal93/wetland_condition_indicators, tag vaat-conn-01-caches-v1 (pre-computed caches)
+VAAT-CONN-01	data/LUI_output	R/download_caches.R	GitHub release miljodirektoratet/ec-indikator-vatmark-2026, tag vaat-conn-01-caches-v1 (pre-computed caches)
+VAAT-CONN-01	data/wetland_map_simplified	R/download_caches.R	GitHub release miljodirektoratet/ec-indikator-vatmark-2026, tag vaat-conn-01-caches-v1 (pre-computed caches)
+VAAT-CONN-01	data/connectivity_output_simplified	R/download_caches.R	GitHub release miljodirektoratet/ec-indikator-vatmark-2026, tag vaat-conn-01-caches-v1 (pre-computed caches)
 VAAT-GJEN-02	data/OpenS_data/nin_data/Naturtyper_nin_0000_norge_4326_FILEGDB.gdb	R/fetch_nin_data.R	https://nedlasting.miljodirektoratet.no/Miljodata/Naturtyper_nin/FILEGDB/4326/Naturtyper_nin_0000_norge_4326_FILEGDB.zip (NiN nature types, Miljødirektoratet)
 VAAT-GJEN-02	data/OpenS_data/bioclim	R/fetch_bioclim_zones.R	https://arcgis06.miljodirektoratet.no/arcgis/rest/services/NIN_hjelpelag/BioklimatiskeSoner/MapServer/0 (Moen bioclimatic zones)
 VAAT-GJEN-01	data/OpenS_data/bioclim	R/fetch_bioclim_zones.R	https://arcgis06.miljodirektoratet.no/arcgis/rest/services/NIN_hjelpelag/BioklimatiskeSoner/MapServer/0 (Moen bioclimatic zones)

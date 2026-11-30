@@ -1,4 +1,4 @@
-# Pinned environment for the wetland_condition_indicators pipelines.
+# Pinned environment for the ec-indikator-vatmark-2026 pipelines.
 #
 # Three layers of pinning, each recorded:
 #   1. rocker/geospatial:4.6.1 pins R and the system GDAL/GEOS/PROJ that

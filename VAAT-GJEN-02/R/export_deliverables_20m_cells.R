@@ -128,7 +128,7 @@ metadata <- c(
   "Justification of references"  = "As VAAT-GJEN-01: reference condition = vegetation height of wetland mapped in good ecological condition (NiN tilstand 'god'); X0 = forest, the end state of encroachment",
   "Data sources"                 = "National 50 cm RGB orthophoto mosaic (Norge i bilder); CHMv2 canopy-height model (Meta / World Resources Institute, open weights); AR5 mire (NIBIO FKB-AR5); OpenStreetMap buildings; references from VAAT-GJEN-01 (Kartverket DTM1/DOM1, AR5, NiN); Moen bioclimatic zones; SSB grid via Kartverket",
   "Method note"                  = "Replaces the earlier VAAT-GJEN-02 version based on NiN wetland polygons. Same cells, height measure, references and scaling as VAAT-GJEN-01, but every 20 m cell of AR5 mire instead of a sample",
-  "Documentation"                = "https://github.com/Chimal93/wetland_condition_indicators/tree/main/VAAT-GJEN-02",
+  "Documentation"                = "https://github.com/miljodirektoratet/ec-indikator-vatmark-2026/tree/main/VAAT-GJEN-02",
   "Column spelling note"         = "reference_high / reference_low as in the platform's example file; the platform docs and the contract text spell them referance_*",
   "Produced by"                  = "Sállir Natur AS",
   "Generated"                    = format(Sys.time(), "%Y-%m-%d %H:%M")

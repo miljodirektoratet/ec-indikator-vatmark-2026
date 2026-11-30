@@ -21,7 +21,7 @@ yearLastUpdate: 2026
 status: complete
 Version: "000.004"
 VersionComment: "New method: CHMv2 calibrated to LiDAR, every 20 m cell of AR5 mire, same cells, height measure, references and scaling as VAAT-GJEN-01"
-url: https://github.com/Chimal93/wetland_condition_indicators/tree/main/VAAT-GJEN-02
+url: https://github.com/miljodirektoratet/ec-indikator-vatmark-2026/tree/main/VAAT-GJEN-02
 Normalised: Yes
 SpatialAggregationPathway: "Truncate/Scale/Transform (sigmoid) per 20 m cell - Aggregate (mean weighted by mire area)"
 Precision: "Agreement with the LiDAR-based indicator at about 21,000 validation cells: sqrt(mean difference^2 + bootstrap SE^2)"

@@ -182,7 +182,7 @@ metadata <- c(
   "Justification of references" = "Data-driven anchors at the 1st/99th percentiles of the national log-ratio distribution, plus two defined ('natural zero') anchors: no infrastructure within 1000 m = reference condition, infrastructure touching the mire = complete disruption",
   "Data sources"                = v_sources,
   "Method note"                 = v_method,
-  "Documentation"               = "https://github.com/Chimal93/wetland_condition_indicators/tree/main/VAAT-CONN-01 ; original: https://ninanor.github.io/ecosystemCondition/connectivity.html",
+  "Documentation"               = "https://github.com/miljodirektoratet/ec-indikator-vatmark-2026/tree/main/VAAT-CONN-01 ; original: https://ninanor.github.io/ecosystemCondition/connectivity.html",
   "Column spelling note"        = "reference_high / reference_low as in the platform's example file; the platform docs and the contract text spell them referance_*",
   "Produced by"                 = "Sállir Natur AS",
   "Generated"                   = format(Sys.time(), "%Y-%m-%d %H:%M")
