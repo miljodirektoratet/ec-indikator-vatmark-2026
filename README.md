@@ -297,9 +297,7 @@ nye høydeprediksjoner for `VAAT-GJEN-02`), står i
 
 ## 7. Lisens / Rettigheter
 
-Se [**LICENSE**-filen](LICENSE.md) for mer informasjon. Koden og
-resultatene er lisensiert under CC BY 4.0, samme lisens som
-`NINAnor/ecosystemCondition`, som metodikken bygger på. Data som hentes av
-skriptene er underlagt lisensene til de opprinnelige kildene.
-
-Copyright (c) 2026 Sállir Natur AS
+Se [**LICENSE**-filen](LICENSE) for mer informasjon. Koden og
+resultatene er lisensiert under MIT-lisensen. Data som hentes av
+skriptene er underlagt lisensene til de opprinnelige kildene. Metodikken
+bygger på NINAs `ecosystemCondition` og ecRxiv (CC BY 4.0).
